@@ -59,6 +59,8 @@ nav a{color:#DCE2E9;text-decoration:none;transition:color .3s}nav a:hover{color:
 .btn{transition:transform .3s,box-shadow .3s}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px -12px rgba(91,155,255,.7)}
 @supports (animation-timeline: view()){.rv{animation:popIn linear both;animation-timeline:view();animation-range:entry 0% entry 55%}.stg>*:nth-child(3n+2){animation-range:entry 6% entry 61%}.stg>*:nth-child(3n){animation-range:entry 12% entry 67%}.val::before{animation:growX linear both;animation-timeline:view();animation-range:entry 20% cover 45%}}
 @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+html{scroll-snap-type:y proximity}.snap{scroll-snap-align:start}
+@media (max-width: 760px){#heroFilm{object-fit:contain !important}#video{background-image:none !important}}
 </style>
 <style>
 img,video,svg{max-width:100%}
@@ -101,22 +103,41 @@ img,video,svg{max-width:100%}
 </div>
 </header>
 
-<section id="video" aria-label="영상으로 만나는 티스베라" style="position: relative; overflow: hidden; min-height: 760px; display: flex; align-items: center; background: #0B0E12 url(assets/tissvera-film-poster.jpg) center / cover no-repeat; border-bottom: 1px solid #232A33">
-<video id="heroFilm" src="assets/tissvera-film.mp4" poster="assets/tissvera-film-poster.jpg" muted loop playsinline preload="auto" aria-label="티스베라 브랜드 영상 — 의료 영상 위 심전도 파형과 로고" style="position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover"></video>
-<div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(11,14,18,.62); pointer-events: none"></div>
+<section id="page1" class="gridbg snap" style="position: relative; overflow: hidden; min-height: calc(100vh - 85px); display: flex; align-items: center; border-bottom: 1px solid #232A33">
 <div class="hscan" aria-hidden="true"></div>
-<div style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; padding: 112px 32px 140px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
-<div style="flex: 1 1 560px; min-width: 0; max-width: 760px">
+<div style="width: 100%; max-width: 1280px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
+<div style="flex: 1 1 560px; min-width: 0">
 <p class="fu" style="margin: 0 0 24px; font-family: 'Inter Tight', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.26em; color: #5B9BFF">MEDICAL IMAGING ANALYSIS</p>
 <h1 style="margin: 0 0 28px; font-family: 'Inter Tight', sans-serif; font-weight: 400; font-size: 76px; line-height: 1.08; letter-spacing: -0.02em"><span class="ln"><span>Measure the tissue.</span></span><span class="ln ln2"><span style="color: #5B9BFF">Reveal the truth.</span></span></h1>
 <p class="fu" style="margin: 0 0 40px; max-width: 580px; font-size: 20px; color: #DCE2E9; line-height: 1.8">티스베라는 초음파·X선·CT·MRI 영상에서 조직을 정밀하게 측정해, 눈으로는 보이지 않던 사실을 수치로 보여 드립니다.</p>
 <div class="fu fu2" style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="#products" class="btn" style="background: #5B9BFF; color: #0B0E12; text-decoration: none; font-weight: 500; padding: 15px 28px; border-radius: 4px">제품 살펴보기</a>
-<button type="button" id="heroSound" aria-pressed="false" data-on="소리 켜고 보기" data-off="소리 끄기" style="border: 1px solid #DCE2E9; background: rgba(11,14,18,.5); color: #F5F7FA; font: inherit; font-size: 16px; padding: 14px 28px; border-radius: 4px; cursor: pointer; min-height: 44px">소리 켜고 보기</button>
+<a href="#video" style="border: 1px solid #3A434E; color: #F5F7FA; text-decoration: none; padding: 14px 28px; border-radius: 4px">소개 영상 보기</a>
 </div>
 </div>
+<div style="flex: 1 1 380px; display: flex; justify-content: center">
+<svg width="400" height="400" viewBox="0 0 64 64" role="img" aria-label="티스베라 심볼" style="overflow: visible">
+<g class="dial" aria-hidden="true"><circle cx="32" cy="32" r="30.5" fill="none" stroke="#2E3B4D" stroke-width=".35" stroke-dasharray=".35 2.05"></circle><circle cx="32" cy="32" r="30.5" fill="none" stroke="#5B9BFF" stroke-width=".5" stroke-dasharray="6 186" opacity=".8"></circle></g>
+<path class="cTL" d="M8 20 V8 H20" fill="none" stroke="#F5F7FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+<path class="cTR" d="M44 8 H56 V20" fill="none" stroke="#F5F7FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+<path class="cBR" d="M56 44 V56 H44" fill="none" stroke="#F5F7FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+<path class="cBL" d="M20 56 H8 V44" fill="none" stroke="#F5F7FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+<path class="pulse" d="M14 34 H23 L27 24 L33 44 L37 30 H50" fill="none" stroke="#5B9BFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+<path class="spark" d="M14 34 H23 L27 24 L33 44 L37 30 H50" fill="none" stroke="#EAF2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" pathLength="96"></path>
+<circle cx="50" cy="30" r="1.8" fill="#5B9BFF"></circle>
+</svg>
 </div>
-<div style="position: absolute; right: 32px; bottom: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 12px">
+</div>
+</section>
+
+<section id="video" class="snap" aria-label="영상으로 만나는 티스베라" style="position: relative; overflow: hidden; height: 100vh; min-height: 480px; background: #0B0E12 url(assets/tissvera-film-poster.jpg) center / cover no-repeat; border-bottom: 1px solid #232A33">
+<video id="heroFilm" muted src="assets/tissvera-film.mp4" poster="assets/tissvera-film-poster.jpg" loop playsinline preload="auto" aria-label="티스베라 브랜드 영상 — 의료 영상 위 심전도 파형과 로고" style="position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover"></video>
+<div style="position: absolute; left: 32px; top: 28px; display: flex; flex-direction: column; gap: 6px; background: rgba(11,14,18,.6); padding: 12px 16px; border-radius: 4px">
+<span style="font-family: 'Inter Tight', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.26em; color: #5B9BFF">FILM</span>
+<h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #F5F7FA">영상으로 만나는 티스베라</h2>
+</div>
+<div style="position: absolute; left: 32px; right: 32px; bottom: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 12px">
+<button type="button" id="heroSound" aria-pressed="false" data-on="소리 켜고 보기" data-off="소리 끄기" style="border: 1px solid #DCE2E9; background: rgba(11,14,18,.7); color: #F5F7FA; font: inherit; font-size: 16px; padding: 10px 22px; border-radius: 4px; cursor: pointer; min-height: 44px">소리 켜고 보기</button>
 <a href="assets/tissvera-film.mp4" download="TISSVERA_film_30s.mp4" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 4px; background: rgba(11,14,18,.6); color: #F5F7FA; text-decoration: none; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>영상 다운로드 (MP4 · 5.6MB)</a>
 <button type="button" id="heroPlay" aria-label="영상 일시정지" data-play="영상 재생" data-pause="영상 일시정지" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #5B9BFF; background: rgba(17,20,24,.75); cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 5v14 M16 5v14" stroke="#5B9BFF" stroke-width="3" stroke-linecap="round"></path><path class="i-play" d="M8 5l11 7-11 7z" fill="#5B9BFF" style="display: none"></path></svg></button>
 </div>
@@ -311,8 +332,10 @@ img,video,svg{max-width:100%}
   snd.textContent=v.muted?snd.dataset.on:snd.dataset.off;snd.setAttribute('aria-pressed',v.muted?'false':'true');}
  v.addEventListener('play',sync);v.addEventListener('pause',sync);v.addEventListener('volumechange',sync);
  function start(){var r=v.play();if(r&&r.catch)r.catch(function(){sync();});}
- if(!(rm&&rm.matches))start();
- if(rm&&rm.addEventListener)rm.addEventListener('change',function(e){if(e.matches)v.pause();else start();});
+ var vis=false;
+ if('IntersectionObserver' in window){new IntersectionObserver(function(es){vis=es[0].isIntersecting&&es[0].intersectionRatio>=.5;if(rm&&rm.matches)return;if(vis)start();else v.pause();},{threshold:[0,.5]}).observe(v.parentNode);}
+ else if(!(rm&&rm.matches))start();
+ if(rm&&rm.addEventListener)rm.addEventListener('change',function(e){if(e.matches)v.pause();else if(vis)start();});
  pl.addEventListener('click',function(){if(v.paused)start();else v.pause();});
  snd.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted&&v.paused)start();});
  sync();

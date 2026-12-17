@@ -101,30 +101,24 @@ img,video,svg{max-width:100%}
 </div>
 </header>
 
-<section class="gridbg" style="position: relative; overflow: hidden; border-bottom: 1px solid #232A33">
+<section id="video" aria-label="영상으로 만나는 티스베라" style="position: relative; overflow: hidden; min-height: 760px; display: flex; align-items: center; background: #0B0E12 url(assets/tissvera-film-poster.jpg) center / cover no-repeat; border-bottom: 1px solid #232A33">
+<video id="heroFilm" src="assets/tissvera-film.mp4" poster="assets/tissvera-film-poster.jpg" muted loop playsinline preload="auto" aria-label="티스베라 브랜드 영상 — 의료 영상 위 심전도 파형과 로고" style="position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover"></video>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(11,14,18,.62); pointer-events: none"></div>
 <div class="hscan" aria-hidden="true"></div>
-<div style="max-width: 1280px; margin: 0 auto; padding: 112px 32px 120px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
-<div style="flex: 1 1 560px; min-width: 0">
+<div style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; padding: 112px 32px 140px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
+<div style="flex: 1 1 560px; min-width: 0; max-width: 760px">
 <p class="fu" style="margin: 0 0 24px; font-family: 'Inter Tight', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.26em; color: #5B9BFF">MEDICAL IMAGING ANALYSIS</p>
 <h1 style="margin: 0 0 28px; font-family: 'Inter Tight', sans-serif; font-weight: 400; font-size: 76px; line-height: 1.08; letter-spacing: -0.02em"><span class="ln"><span>Measure the tissue.</span></span><span class="ln ln2"><span style="color: #5B9BFF">Reveal the truth.</span></span></h1>
 <p class="fu" style="margin: 0 0 40px; max-width: 580px; font-size: 20px; color: #DCE2E9; line-height: 1.8">티스베라는 초음파·X선·CT·MRI 영상에서 조직을 정밀하게 측정해, 눈으로는 보이지 않던 사실을 수치로 보여 드립니다.</p>
 <div class="fu fu2" style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="#products" class="btn" style="background: #5B9BFF; color: #0B0E12; text-decoration: none; font-weight: 500; padding: 15px 28px; border-radius: 4px">제품 살펴보기</a>
-<a href="#video" style="border: 1px solid #3A434E; color: #F5F7FA; text-decoration: none; padding: 14px 28px; border-radius: 4px">소개 영상 보기</a>
+<button type="button" id="heroSound" aria-pressed="false" data-on="소리 켜고 보기" data-off="소리 끄기" style="border: 1px solid #DCE2E9; background: rgba(11,14,18,.5); color: #F5F7FA; font: inherit; font-size: 16px; padding: 14px 28px; border-radius: 4px; cursor: pointer; min-height: 44px">소리 켜고 보기</button>
 </div>
 </div>
-<div style="flex: 1 1 380px; display: flex; justify-content: center">
-<svg width="400" height="400" viewBox="0 0 64 64" role="img" aria-label="티스베라 심볼" style="overflow: visible">
-<g class="dial" aria-hidden="true"><circle cx="32" cy="32" r="30.5" fill="none" stroke="#2E3B4D" stroke-width=".35" stroke-dasharray=".35 2.05"></circle><circle cx="32" cy="32" r="30.5" fill="none" stroke="#5B9BFF" stroke-width=".5" stroke-dasharray="6 186" opacity=".8"></circle></g>
-<path class="cTL" d="M8 20 V8 H20" fill="none" stroke="#F5F7FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-<path class="cTR" d="M44 8 H56 V20" fill="none" stroke="#F5F7FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-<path class="cBR" d="M56 44 V56 H44" fill="none" stroke="#F5F7FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-<path class="cBL" d="M20 56 H8 V44" fill="none" stroke="#F5F7FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-<path class="pulse" d="M14 34 H23 L27 24 L33 44 L37 30 H50" fill="none" stroke="#5B9BFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-<path class="spark" d="M14 34 H23 L27 24 L33 44 L37 30 H50" fill="none" stroke="#EAF2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" pathLength="96"></path>
-<circle cx="50" cy="30" r="1.8" fill="#5B9BFF"></circle>
-</svg>
 </div>
+<div style="position: absolute; right: 32px; bottom: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 12px">
+<a href="assets/tissvera-film.mp4" download="TISSVERA_film_30s.mp4" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 4px; background: rgba(11,14,18,.6); color: #F5F7FA; text-decoration: none; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>영상 다운로드 (MP4 · 5.6MB)</a>
+<button type="button" id="heroPlay" aria-label="영상 일시정지" data-play="영상 재생" data-pause="영상 일시정지" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #5B9BFF; background: rgba(17,20,24,.75); cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 5v14 M16 5v14" stroke="#5B9BFF" stroke-width="3" stroke-linecap="round"></path><path class="i-play" d="M8 5l11 7-11 7z" fill="#5B9BFF" style="display: none"></path></svg></button>
 </div>
 </section>
 
@@ -141,30 +135,6 @@ img,video,svg{max-width:100%}
 </div>
 </section>
 
-<section id="video" style="max-width: 1280px; margin: 0 auto; padding: 112px 32px">
-<div class="reveal">
-<p style="margin: 0 0 12px; font-family: 'Inter Tight', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.26em; color: #5B9BFF">FILM</p>
-<h2 style="margin: 0 0 56px; font-size: 40px; font-weight: 700; letter-spacing: -0.01em">영상으로 만나는 티스베라</h2>
-</div>
-<div class="reveal" style="position: relative; margin: 0 16px">
-<img src="assets/tissvera-film-poster.jpg" alt="티스베라 브랜드 영상 — 의료 영상 위 심전도 파형과 로고" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #0B0E12; border: 1px solid #2E3641; border-radius: 6px">
-
-<div class="corners" aria-hidden="true"><span style="top: 0; left: 0; border-top-width: 2px; border-left-width: 2px"></span><span style="top: 0; right: 0; border-top-width: 2px; border-right-width: 2px"></span><span style="bottom: 0; left: 0; border-bottom-width: 2px; border-left-width: 2px"></span><span style="bottom: 0; right: 0; border-bottom-width: 2px; border-right-width: 2px"></span></div>
-<div data-hide-on-play aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; border-radius: 6px; pointer-events: none">
-<div class="scan"></div>
-<span style="position: absolute; top: 22px; left: 26px; font-family: 'Inter Tight', sans-serif; font-size: 12px; letter-spacing: 0.22em; color: #DCE2E9">TISSVERA FILM</span>
-<span style="position: absolute; top: 22px; right: 26px; font-family: 'Inter Tight', sans-serif; font-size: 12px; letter-spacing: 0.12em; color: #DCE2E9">00:30</span>
-</div>
-
-<div style="position: absolute; left: 32px; bottom: 28px; display: flex; align-items: center; gap: 16px">
-<button data-on="play" aria-label="소개 영상 재생" style="position: relative; width: 72px; height: 72px; border-radius: 50%; border: 1px solid #5B9BFF; background: rgba(17,20,24,.75); cursor: pointer; display: flex; align-items: center; justify-content: center"><span class="ring"></span><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#5B9BFF"></path></svg></button>
-<span style="font-size: 16px; color: #F5F7FA; background: rgba(11,14,18,.7); padding: 4px 12px; border-radius: 4px">소개 영상 재생 · 0:30</span>
-</div>
-
-
-</div>
-<div class="reveal" style="margin: 28px 16px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 16px"><a href="assets/tissvera-film.mp4" download="TISSVERA_film_30s.mp4" class="btn" style="display: inline-flex; align-items: center; gap: 10px; border: 1px solid #5B9BFF; color: #F5F7FA; text-decoration: none; padding: 13px 22px; border-radius: 4px; font-size: 16px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>영상 다운로드 (MP4 · 5.6MB)</a><span style="font-size: 14px; color: #A7B1BE">원본 화질은 문의 주시면 보내 드려요</span></div>
-</section>
 
 <section id="products" style="background: #0D1014; border-top: 1px solid #232A33; border-bottom: 1px solid #232A33">
 <div style="max-width: 1280px; margin: 0 auto; padding: 112px 32px">
@@ -331,11 +301,22 @@ img,video,svg{max-width:100%}
 </div>
 
 <script>
-document.querySelectorAll('[data-on="play"]').forEach(function(b){b.addEventListener('click',function(){
- var box=b.closest('.reveal');var img=box.querySelector('img');var v=document.createElement('video');
- v.src='assets/tissvera-film.mp4';v.poster='assets/tissvera-film-poster.jpg';v.controls=true;v.autoplay=true;v.playsInline=true;
- v.setAttribute('style',img.getAttribute('style'));img.replaceWith(v);
- box.querySelectorAll('[data-hide-on-play]').forEach(function(e){e.remove()});b.closest('div').remove();v.play();});});
+(function(){
+ var v=document.getElementById('heroFilm');if(!v)return;
+ var snd=document.getElementById('heroSound'),pl=document.getElementById('heroPlay');
+ var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)');
+ v.muted=true;
+ function sync(){var p=v.paused;pl.setAttribute('aria-label',p?pl.dataset.play:pl.dataset.pause);
+  pl.querySelector('.i-play').style.display=p?'':'none';pl.querySelector('.i-pause').style.display=p?'none':'';
+  snd.textContent=v.muted?snd.dataset.on:snd.dataset.off;snd.setAttribute('aria-pressed',v.muted?'false':'true');}
+ v.addEventListener('play',sync);v.addEventListener('pause',sync);v.addEventListener('volumechange',sync);
+ function start(){var r=v.play();if(r&&r.catch)r.catch(function(){sync();});}
+ if(!(rm&&rm.matches))start();
+ if(rm&&rm.addEventListener)rm.addEventListener('change',function(e){if(e.matches)v.pause();else start();});
+ pl.addEventListener('click',function(){if(v.paused)start();else v.pause();});
+ snd.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted&&v.paused)start();});
+ sync();
+})();
 </script>
 </body>
 </html>
